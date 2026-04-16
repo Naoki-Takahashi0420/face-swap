@@ -1,0 +1,9 @@
+venv/
+vendor/
+models/*.pth
+models/*.safetensors
+output/*.mp4
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
