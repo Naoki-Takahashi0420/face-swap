@@ -7,7 +7,8 @@ MODELS_DIR="/app/vendor/MuseTalk/models"
 if [ ! -f "$MODELS_DIR/musetalkV15/unet.pth" ]; then
     echo "=== モデルをダウンロード中... ==="
 
-    pip install -q -U "huggingface_hub[cli]" gdown
+    # 古いバージョンを固定（新バージョンではhuggingface-cliがhfに変更されたため）
+    pip install -q "huggingface_hub[cli]==0.25.2" gdown
 
     mkdir -p "$MODELS_DIR"/{musetalk,musetalkV15,syncnet,dwpose,face-parse-bisent,sd-vae,whisper}
 
